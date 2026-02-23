@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ME. - Portofolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <nav class="nav">
+        <div class="nav-inner">
+            <div class="logo">SAYA.</div>
+            <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+            <ul class="nav-links">
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#work">Karya</a></li>
+                <li><a href="#contact">Kontak</a></li>
+                <li><a href="social.html">Link</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero fade-in" id="home">
+            <!-- decorative SVG / floating shapes -->
+            <div class="hero-decor" aria-hidden="true"> 
+                <svg class="decor-svg" viewBox="0 0 800 200" preserveAspectRatio="none">
+                    <circle cx="60" cy="40" r="40" fill="#ffffff" opacity="0.03"></circle>
+                    <circle cx="720" cy="120" r="80" fill="#ffffff" opacity="0.02"></circle>
+                </svg>
+            </div>
+            <p class="subtitle">Landing Page</p>
+            <h1>Halo, Saya <span class="outline">Desainer</span> & <span class="bg-text">Developer.</span></h1>
+            <p class="desc">Membangun pengalaman digital yang bersih, fungsional, dan elegan dengan vibes cooding.</p>
+            
+            <div class="hero-action">
+                <a href="#work" class="btn btn-primary">Lihat Projek Saya</a>
+                <div class="social-icons">
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" aria-label="Github"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="scroll-indicator" aria-hidden="true"><span></span></div>
+        </section>
+
+        <!-- Project Modal -->
+        <div id="project-modal" class="modal" aria-hidden="true">
+            <div class="modal-overlay"></div>
+            <div class="modal-content">
+                <button class="modal-close" aria-label="Tutup modal">✕</button>
+                <div class="modal-body">
+                    <img id="modal-image" src="" alt="Project" class="modal-image">
+                    <div class="modal-info">
+                        <h2 id="modal-title"></h2>
+                        <p id="modal-category"></p>
+                        <p id="modal-description"></p>
+                        <div class="modal-tags" id="modal-tags"></div>
+                        <a id="modal-link" href="#" class="btn btn-primary" target="_blank">Kunjungi Project</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="divider">
+
+        <section id="about" class="profile-grid fade-in">
+            <div class="profile-card">
+                <div class="img-box profile-img-interactive">
+                    <img src="WhatsApp Image 2026-02-23 at 15.20.17.jpeg" alt="Foto Profil Saya">
+                </div>
+                <p class="img-label">Profil</p>
+                <div class="tags">
+                    <span>Desain UI/UX</span>
+                    <span>HTML/CSS</span>
+                    <span>JavaScript</span>
+                    <span>Branding</span>
+                </div>
+            </div>
+
+            <div class="about-info">
+                <h2>About Me.</h2>
+                <p>Saya adalah seorang kreatif yang fokus pada pengembangan web dan desain visual. Berbekal pengalaman dalam membangun antarmuka yang ramah pengguna, saya selalu berusaha memberikan hasil terbaik untuk setiap proyek.</p>
+                
+                <div class="project-header" id="work">
+                    <h2>Projek Terpilih.</h2>
+                </div>
+                
+                <div class="work-grid">
+                    <div class="work-card" data-project-id="1">
+                        <div class="work-img" style="background-image:url('images.jpg')"><div class="work-overlay"><button class="btn work-btn">Lihat</button></div></div>
+                        <h4>E-Commerce UI/UX</h4>
+                        <p>Web Design / 2025</p>
+                    </div>
+                    <div class="work-card" data-project-id="2">
+                        <div class="work-img" style="background-image:url('brand.jpg')"><div class="work-overlay"><button class="btn work-btn">Lihat</button></div></div>
+                        <h4>Brand Identity</h4>
+                        <p>Graphic Design / 2026</p>
+                    </div>
+                    <div class="work-card" data-project-id="3">
+                        <div class="work-img" style="background-image:url('download.jpg')"><div class="work-overlay"><button class="btn work-btn">Lihat</button></div></div>
+                        <h4>Mobile App</h4>
+                        <p>App Design / 2027</p>
+                    </div>
+                </div>
+                
+                <div class="skills">
+                    <h3>Keahlian</h3>
+                    <div class="skill"><label>UI/UX</label><div class="skill-bar" data-percent="90"><div class="skill-fill"></div></div></div>
+                    <div class="skill"><label>Frontend</label><div class="skill-bar" data-percent="85"><div class="skill-fill"></div></div></div>
+                    <div class="skill"><label>Branding</label><div class="skill-bar" data-percent="75"><div class="skill-fill"></div></div></div>
+                </div>
+                
+                <div class="achievements">
+                    <h3>Pencapaian</h3>
+                    <div class="achievement-grid">
+                        <div class="achievement-card fade-in">
+                            <div class="achievement-icon"><i class="fas fa-medal"></i></div>
+                            <h4>Juara Akademik</h4>
+                            <p>Nothing, Mwehehe</p>
+                        </div>
+                        <div class="achievement-card fade-in">
+                            <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+                            <h4>Kompetisi FFNS</h4>
+                            <p>Medali Emas FFNS Provinsi</p>
+                        </div>
+                        <div class="achievement-card fade-in">
+                            <div class="achievement-icon"><i class="fas fa-gamepad"></i></div>
+                            <h4>Champion Madiun FF Tour</h4>
+                            <p>Menjuarai Turnamen Free Fire Madiun 2023</p>
+                        </div>
+                        <div class="achievement-card fade-in">
+                            <div class="achievement-icon"><i class="fas fa-network-wired"></i></div>
+                            <h4>Networking & Internet</h4>
+                            <p>Halper Lomba Jaringan & Internet 2024</p>
+                        </div>
+                        <div class="achievement-card fade-in">
+                            <div class="achievement-icon"><i class="fas fa-laptop-code"></i></div>
+                            <h4>Coding Competition</h4>
+                            <p>Top 10 Kompetisi Pemrograman</p>
+                        </div>
+                        <div class="achievement-card fade-in">
+                            <div class="achievement-icon"><i class="fas fa-handshake"></i></div>
+                            <h4>Kepemimpinan</h4>
+                            <p>Ketua Guild & Organisasi Epep</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contact" class="fade-in">
+            <h2>Ayo Berdiskusi.</h2>
+            <p>Anda bisa menghubungi saya di <a href="mailto:feryardh34@gmail.com" class="mail-link">feryardh34@gmail.com</a></p>
+            
+            <div class="motivation-section">
+                <p class="motivation-text">がんばれよ</p>
+                <p class="motivation-subtitle">~ Hard Work ~</p>
+                <p class="motivation-meaning">規律はすべてに優先する</p>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                    <a href="#"><i class="fab fa-github"></i> Github</a>
+                    <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+                </div>
+                <p class="copy">&copy; 2026 Feryansyh. Hak Cipta Dilindungi.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
